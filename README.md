@@ -22,16 +22,9 @@ An end-to-end credit risk analytics project analyzing **35,000 personal loans ($
    - Built `vw_powerbi_credit_vintage` with custom sort columns (`risk_band_sort` and `cohort_date`), DAX measures (`30+ DPD Rate %`, `90+ DPD Rate %`, `90+ DPD Spread (Very High vs Low)`), KPI cards, vintage trend lines, band comparisons, and an employment-by-tenure risk matrix.
 
 ## Repository Structure
-```text
-credit-risk-vintage-delinquency-sql-powerbi/
-├── README.md
-├── sql/
-│   ├── 01_stage1_sanity_and_status.sql
-│   ├── 02_stage1_base_view_and_dpd.sql
-│   ├── 03_stage2_risk_segmentation.sql
-│   ├── 04_stage2_fico_band_update.sql
-│   ├── 05_stage3_vintage_window_analysis.sql
-│   └── 06_stage4_powerbi_reporting_view.sql
-└── powerbi/
-    ├── Credit_Risk_Vintage_Analysis.pbix
-    └── dashboard_overview.png
+- `README.md` — Project summary, architecture, and key portfolio insights
+- `sql/` — Numbered PostgreSQL scripts (`01` through `06`) for data validation, risk banding, window-function vintage analysis, and Power BI reporting views
+- `powerbi/` — Power BI Desktop workbook (`.pbix`) and dashboard visuals
+
+## Dashboard Preview
+<img width="1838" height="1036" alt="dashboard_overview" src="https://github.com/user-attachments/assets/c963ac19-4e56-4583-875b-871876e2ba8c" />
